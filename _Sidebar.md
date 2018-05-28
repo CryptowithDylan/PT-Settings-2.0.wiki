@@ -1,1 +1,1 @@
-# [![imagecaption](https://octodex.github.com/images/mcefeeline.jpg)](https://discord.gg/jZ5RNn3)
+# [![imagecaption](https://imageshack.com/a/img922/4215/baSe2N.jpg)](https://discord.gg/jZ5RNn3)
